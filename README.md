@@ -176,85 +176,59 @@
 <sub><b>04 / SELECTED WORK</b></sub>
 ### Featured Projects
 
-<sub><b>LIVE DEPLOYMENTS</b></sub>
-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/FLAGSHIP-0c4a6e?style=flat-square" alt="Flagship" />
-      <img src="https://img.shields.io/badge/LIVE_DEMO-0f766e?style=flat-square" alt="Live Demo" /><br/><br/>
-      <b>FreshDetect AI 1.1</b><br/>
-      <sub>Image-based food freshness detection platform built for faster, repeatable quality inspection.</sub><br/><br/>
-      <sub>• Real-time detection &amp; classification pipeline<br/>
-      • Responsive inspection dashboard with Tailwind CSS<br/>
-      • Exportable spreadsheet reports via SheetJS</sub><br/><br/>
-      <code>YOLOv8</code> <code>OpenCV</code> <code>Flask</code> <code>Tailwind</code> <code>SheetJS</code><br/><br/>
-      <a href="https://freshdetect-ai.vercel.app"><img src="https://img.shields.io/badge/DEMO-FreshDetect%20AI-0c1526?style=flat-square&logo=vercel&logoColor=7dd3fc&labelColor=0c4a6e" alt="Open FreshDetect AI Demo" /></a>
+      <b>FreshDetect AI 1.1</b> &nbsp;<code>Live Demo</code><br/>
+      <sub>Food freshness detection web app with real-time analysis and exportable reports.</sub><br/><br/>
+      <sub>YOLOv8 · OpenCV · Flask · Tailwind · SheetJS</sub><br/>
+      <sub><a href="https://freshdetect-ai.vercel.app"><b>Open live demo &rarr;</b></a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/FLAGSHIP-0c4a6e?style=flat-square" alt="Flagship" />
-      <img src="https://img.shields.io/badge/AGENTIC_WEB-1e3a5f?style=flat-square" alt="Agentic Web" /><br/><br/>
-      <b>CareMesh</b><br/>
-      <sub>Multi-actor healthcare coordination web system bridging a central hub, clinic views &amp; pharmacy workflows.</sub><br/><br/>
-      <sub>• Coordinated patient vault &amp; booking workflows<br/>
-      • Separate clinic scheduling &amp; pharmacy stock flows<br/>
-      • Built for clear multi-system demo &amp; verification</sub><br/><br/>
-      <code>Agentic Flow</code> <code>Web App</code> <code>API</code><br/><br/>
-      <a href="https://caremesh-agentic-web.vercel.app"><img src="https://img.shields.io/badge/DEMO-CareMesh-0c1526?style=flat-square&logo=vercel&logoColor=7dd3fc&labelColor=0c4a6e" alt="Open CareMesh Demo" /></a>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
-<sub><b>SELECTED BUILDS &amp; HACKATHON ENTRIES</b></sub>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/OPEN_SOURCE-0f766e?style=flat-square" alt="Open Source" /><br/><br/>
-      <b>SetVeen</b><br/>
-      <sub>Discrete math app with 20-record datasets, Venn diagrams &amp; Inclusion-Exclusion tools.</sub><br/><br/>
-      <code>HTML</code> <code>CSS</code> <code>JavaScript</code><br/><br/>
-      <a href="https://github.com/muhammadfakrurazi/SetVeen"><img src="https://img.shields.io/badge/REPO-SetVeen-0c1526?style=flat-square&logo=github&logoColor=7dd3fc&labelColor=0f766e" alt="View SetVeen Repository" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/HACKATHON-1e3a5f?style=flat-square" alt="Hackathon" />
-      <img src="https://img.shields.io/badge/1ENGAGE-334155?style=flat-square" alt="1ENGAGE" /><br/><br/>
-      <b>SINARA</b><br/>
-      <sub>WhatsApp AI agent with Ephemeral KYC Vault, Visual Co-Annotation &amp; Dialect Voice.</sub><br/><br/>
-      <code>AI Agent</code> <code>KYC Vault</code> <code>Voice AI</code><br/><br/>
-      <img src="https://img.shields.io/badge/EVENT-Martech%202026-0c1526?style=flat-square&labelColor=1e3a5f" alt="Martech Hackathon 2026" />
+      <b>CareMesh</b> &nbsp;<code>Live Demo</code><br/>
+      <sub>Healthcare coordination hub linking patient bookings, clinic schedules, and pharmacy stock.</sub><br/><br/>
+      <sub>Agentic Flow · Web App · API</sub><br/>
+      <sub><a href="https://caremesh-agentic-web.vercel.app"><b>Open live demo &rarr;</b></a></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/HACKATHON-1e3a5f?style=flat-square" alt="Hackathon" />
-      <img src="https://img.shields.io/badge/DEVPOST-334155?style=flat-square" alt="Devpost" /><br/><br/>
-      <b>VaultMind</b><br/>
-      <sub>Local cross-artifact research &amp; drift auditor built for traceable technical outputs.</sub><br/><br/>
-      <code>AI Tooling</code> <code>Local Audit</code><br/><br/>
-      <img src="https://img.shields.io/badge/EVENT-PayPal%20AI-0c1526?style=flat-square&labelColor=1e3a5f" alt="PayPal AI Hackathon" />
+      <b>SetVeen</b> &nbsp;<code>Open Source</code><br/>
+      <sub>Discrete math web app with Venn diagrams, datasets, and Inclusion-Exclusion tools.</sub><br/><br/>
+      <sub>HTML · CSS · JavaScript</sub><br/>
+      <sub><a href="https://github.com/muhammadfakrurazi/SetVeen"><b>View repository &rarr;</b></a></sub>
     </td>
     <td width="50%" valign="top">
-      <img src="https://img.shields.io/badge/FULL--STACK-1e3a5f?style=flat-square" alt="Full-Stack" />
-      <img src="https://img.shields.io/badge/POS_APP-334155?style=flat-square" alt="POS App" /><br/><br/>
-      <b>Coffee Shop POS &amp; Ordering</b><br/>
-      <sub>Public ordering &amp; admin POS with live tables, reservations, payroll &amp; menu picks.</sub><br/><br/>
-      <code>Python</code> <code>Flask</code> <code>SQLite</code><br/><br/>
-      <img src="https://img.shields.io/badge/BUILD-Full--Stack%20POS-0c1526?style=flat-square&labelColor=334155" alt="Full-Stack POS Build" />
+      <b>SINARA</b> &nbsp;<code>Hackathon</code><br/>
+      <sub>WhatsApp AI agent with Ephemeral KYC Vault, visual co-annotation, and dialect voice.</sub><br/><br/>
+      <sub>AI Agent · KYC Vault · Voice AI</sub><br/>
+      <sub>Martech Hackathon 2026 · 1ENGAGE</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>VaultMind</b> &nbsp;<code>Hackathon</code><br/>
+      <sub>Local cross-artifact research and drift auditor for traceable technical outputs.</sub><br/><br/>
+      <sub>AI Tooling · Local Audit</sub><br/>
+      <sub>PayPal AI Hackathon · Devpost</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b>Coffee Shop POS</b> &nbsp;<code>Full-Stack</code><br/>
+      <sub>Online ordering and admin POS with live tables, reservations, payroll, and menu picks.</sub><br/><br/>
+      <sub>Python · Flask · SQLite</sub><br/>
+      <sub>Ordering &amp; Admin Web App</sub>
     </td>
   </tr>
 </table>
 
 <details>
-  <summary><b>Archive — IoT Concepts, ML Models, Coursework &amp; Prototypes</b></summary>
+  <summary><b>Archive — 7 more builds, IoT &amp; prototypes</b></summary>
   <br/>
   <table>
     <tr>
       <th align="left">Project</th>
       <th align="left">Summary</th>
-      <th align="left">Tech / Context</th>
+      <th align="left">Stack / Context</th>
     </tr>
     <tr>
       <td><b>SIM Apotek</b></td>
@@ -263,13 +237,13 @@
     </tr>
     <tr>
       <td><b>Kartu Mutu Lot Ikan</b></td>
-      <td>Offline-first ESP32/DS18B20 temperature logger, TFLite freshness classifier &amp; QR quality passport</td>
-      <td><sub>TPI/PPS Lampulo Concept</sub></td>
+      <td>Offline-first ESP32/DS18B20 temperature logger, TFLite freshness model &amp; QR passport</td>
+      <td><sub>TPI/PPS Lampulo</sub></td>
     </tr>
     <tr>
       <td><b>NutriSafe AI</b></td>
-      <td>IoT &amp; Edge AI thermal-time spoilage monitoring concept for the 5°C–60°C danger zone</td>
-      <td><sub>SPPG Kitchen Concept</sub></td>
+      <td>IoT &amp; Edge AI spoilage monitoring concept for the 5°C–60°C danger zone</td>
+      <td><sub>SPPG Kitchen</sub></td>
     </tr>
     <tr>
       <td><b>Waste Classifier</b></td>
@@ -278,7 +252,7 @@
     </tr>
     <tr>
       <td><b>PC Production Optimizer</b></td>
-      <td>Bottom-Up Tabulation Dynamic Programming script to optimize assembly production budgets</td>
+      <td>Bottom-Up Tabulation DP script to optimize custom PC assembly budgets</td>
       <td><sub>Python · Algorithms</sub></td>
     </tr>
     <tr>
@@ -288,7 +262,7 @@
     </tr>
     <tr>
       <td><b>Smart Parking Barrier</b></td>
-      <td>Automatic barrier prototype with ultrasonic distance sensing, servo &amp; I2C LCD</td>
+      <td>Automatic barrier prototype with ultrasonic sensor, servo &amp; I2C LCD</td>
       <td><sub>Arduino Uno · HC-SR04 · SG90</sub></td>
     </tr>
   </table>
