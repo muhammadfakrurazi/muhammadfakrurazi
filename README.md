@@ -20,7 +20,6 @@
   <a href="#overview"><b>Overview</b></a> &nbsp;·&nbsp;
   <a href="#coding-momentum"><b>Momentum</b></a> &nbsp;·&nbsp;
   <a href="#active-sprint"><b>Sprint</b></a> &nbsp;·&nbsp;
-  <a href="#featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
   <a href="#builder-journey"><b>Journey</b></a> &nbsp;·&nbsp;
   <a href="#engineering-toolkit"><b>Toolkit</b></a> &nbsp;·&nbsp;
   <a href="#how-i-ship"><b>Process</b></a> &nbsp;·&nbsp;
@@ -173,104 +172,7 @@
 
 <br/>
 
-<sub><b>04 / SELECTED WORK</b></sub>
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>FreshDetect AI 1.1</b> &nbsp;<code>Live Demo</code><br/>
-      <sub>Food freshness detection web app with real-time analysis and exportable reports.</sub><br/><br/>
-      <sub>YOLOv8 · OpenCV · Flask · Tailwind · SheetJS</sub><br/>
-      <sub><a href="https://freshdetect-ai.vercel.app"><b>Open live demo &rarr;</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>CareMesh</b> &nbsp;<code>Live Demo</code><br/>
-      <sub>Healthcare coordination hub linking patient bookings, clinic schedules, and pharmacy stock.</sub><br/><br/>
-      <sub>Agentic Flow · Web App · API</sub><br/>
-      <sub><a href="https://caremesh-agentic-web.vercel.app"><b>Open live demo &rarr;</b></a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>SetVeen</b> &nbsp;<code>Open Source</code><br/>
-      <sub>Discrete math web app with Venn diagrams, datasets, and Inclusion-Exclusion tools.</sub><br/><br/>
-      <sub>HTML · CSS · JavaScript</sub><br/>
-      <sub><a href="https://github.com/muhammadfakrurazi/SetVeen"><b>View repository &rarr;</b></a></sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>SINARA</b> &nbsp;<code>Hackathon</code><br/>
-      <sub>WhatsApp AI agent with Ephemeral KYC Vault, visual co-annotation, and dialect voice.</sub><br/><br/>
-      <sub>AI Agent · KYC Vault · Voice AI</sub><br/>
-      <sub>Martech Hackathon 2026 · 1ENGAGE</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>VaultMind</b> &nbsp;<code>Hackathon</code><br/>
-      <sub>Local cross-artifact research and drift auditor for traceable technical outputs.</sub><br/><br/>
-      <sub>AI Tooling · Local Audit</sub><br/>
-      <sub>PayPal AI Hackathon · Devpost</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>Coffee Shop POS</b> &nbsp;<code>Full-Stack</code><br/>
-      <sub>Online ordering and admin POS with live tables, reservations, payroll, and menu picks.</sub><br/><br/>
-      <sub>Python · Flask · SQLite</sub><br/>
-      <sub>Ordering &amp; Admin Web App</sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>Archive — 7 more builds, IoT &amp; prototypes</b></summary>
-  <br/>
-  <table>
-    <tr>
-      <th align="left">Project</th>
-      <th align="left">Summary</th>
-      <th align="left">Stack / Context</th>
-    </tr>
-    <tr>
-      <td><b>SIM Apotek</b></td>
-      <td>Pharmacy portal with prescription queue tracking, audit logs &amp; role-based flows</td>
-      <td><sub>Laravel · PHP · MySQL</sub></td>
-    </tr>
-    <tr>
-      <td><b>Kartu Mutu Lot Ikan</b></td>
-      <td>Offline-first ESP32/DS18B20 temperature logger, TFLite freshness model &amp; QR passport</td>
-      <td><sub>TPI/PPS Lampulo</sub></td>
-    </tr>
-    <tr>
-      <td><b>NutriSafe AI</b></td>
-      <td>IoT &amp; Edge AI spoilage monitoring concept for the 5°C–60°C danger zone</td>
-      <td><sub>SPPG Kitchen</sub></td>
-    </tr>
-    <tr>
-      <td><b>Waste Classifier</b></td>
-      <td>2,000-image 3-class transfer learning model (recyclable, food, hazardous)</td>
-      <td><sub>MobileNetV2 · Kaggle</sub></td>
-    </tr>
-    <tr>
-      <td><b>PC Production Optimizer</b></td>
-      <td>Bottom-Up Tabulation DP script to optimize custom PC assembly budgets</td>
-      <td><sub>Python · Algorithms</sub></td>
-    </tr>
-    <tr>
-      <td><b>LogicDiskrit</b></td>
-      <td>Interactive truth table simulator &amp; logical argument validator</td>
-      <td><sub>HTML/JS · Streamlit</sub></td>
-    </tr>
-    <tr>
-      <td><b>Smart Parking Barrier</b></td>
-      <td>Automatic barrier prototype with ultrasonic sensor, servo &amp; I2C LCD</td>
-      <td><sub>Arduino Uno · HC-SR04 · SG90</sub></td>
-    </tr>
-  </table>
-</details>
-
-<br/>
-
-<sub><b>05 / GROWTH &amp; RECOGNITION</b></sub>
+<sub><b>04 / GROWTH &amp; RECOGNITION</b></sub>
 ### Builder Journey
 
 <table>
@@ -322,7 +224,7 @@
 
 <br/>
 
-<sub><b>06 / TECHNICAL ARSENAL</b></sub>
+<sub><b>05 / TECHNICAL ARSENAL</b></sub>
 ### Engineering Toolkit
 
 <table>
@@ -387,7 +289,7 @@
 
 <br/>
 
-<sub><b>07 / WORKFLOW &amp; PRINCIPLES</b></sub>
+<sub><b>06 / WORKFLOW &amp; PRINCIPLES</b></sub>
 ### How I Ship
 
 ```mermaid
